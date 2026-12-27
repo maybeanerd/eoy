@@ -15,7 +15,7 @@
   "devDependencies": {
     "@iconify-json/logos": "1.2.21",
     "@iconify-json/mdi": "1.2.3",
-    "@slidev/cli": "52.18.0",
+    "@slidev/cli": "53.2.1",
     "@slidev/theme-apple-basic": "0.25.1",
     "playwright-chromium": "1.66.0",
     "rimraf": "6.1.5"
