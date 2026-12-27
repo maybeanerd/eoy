@@ -16,13 +16,13 @@ importers:
         version: 1.2.3
       '@slidev/cli':
         specifier: 52.18.0
-        version: 52.18.0(@nuxt/kit@3.14.1592(rollup@4.52.3))(@types/markdown-it@14.1.2)(@types/node@22.15.18)(@vue/compiler-sfc@3.5.40)(cac@7.0.0)(esbuild@0.27.2)(lightningcss@1.32.0)(markdown-it-async@2.2.0)(markdown-it@14.3.0)(playwright-chromium@1.60.0)(postcss@8.5.23)(rolldown@1.1.5)(rollup@4.52.3)(srvx@0.12.4)(tsx@4.19.2)
+        version: 52.18.0(@nuxt/kit@3.14.1592(rollup@4.52.3))(@types/markdown-it@14.1.2)(@types/node@22.15.18)(@vue/compiler-sfc@3.5.40)(cac@7.0.0)(esbuild@0.27.2)(lightningcss@1.32.0)(markdown-it-async@2.2.0)(markdown-it@14.3.0)(playwright-chromium@1.66.0)(postcss@8.5.23)(rolldown@1.1.5)(rollup@4.52.3)(srvx@0.12.4)(tsx@4.19.2)
       '@slidev/theme-apple-basic':
         specifier: 0.25.1
         version: 0.25.1
       playwright-chromium:
-        specifier: 1.60.0
-        version: 1.60.0
+        specifier: 1.66.0
+        version: 1.66.0
       rimraf:
         specifier: 6.1.5
         version: 6.1.5
@@ -3358,14 +3358,14 @@ packages:
   plantuml-encoder@1.4.0:
     resolution: {integrity: sha512-sxMwpDw/ySY1WB2CE3+IdMuEcWibJ72DDOsXLkSmEaSzwEUaYBT6DWgOfBiHGCux4q433X6+OEFWjlVqp7gL6g==}
 
-  playwright-chromium@1.60.0:
-    resolution: {integrity: sha512-xxz9pc2HIxQW/Qg9ijG2fZOHRT//KhLo0KfvJRa45YYRrcA7ZONoilgJR40SW5pmecb6HkuROaeViXoCaXTZyQ==}
-    engines: {node: '>=18'}
+  playwright-chromium@1.66.0:
+    resolution: {integrity: sha512-Qxgso6rgotX0XOCeSnF51vuL3dxh/MPO3el8fGoTP5YD4u7sQ4ollH22PbupPalWHccEGATvxbZpaqIYgk1TMw==}
+    engines: {node: '>=20'}
     hasBin: true
 
-  playwright-core@1.60.0:
-    resolution: {integrity: sha512-9bW6zvX/m0lEbgTKJ6YppOKx8H3VOPBMOCFh2irXFOT4BbHgrx5hPjwJYLT40Lu+4qtD36qKc/Hn56StUW57IA==}
-    engines: {node: '>=18'}
+  playwright-core@1.66.0:
+    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
+    engines: {node: '>=20'}
     hasBin: true
 
   points-on-curve@0.2.0:
@@ -5215,7 +5215,7 @@ snapshots:
   '@sindresorhus/merge-streams@2.3.0':
     optional: true
 
-  '@slidev/cli@52.18.0(@nuxt/kit@3.14.1592(rollup@4.52.3))(@types/markdown-it@14.1.2)(@types/node@22.15.18)(@vue/compiler-sfc@3.5.40)(cac@7.0.0)(esbuild@0.27.2)(lightningcss@1.32.0)(markdown-it-async@2.2.0)(markdown-it@14.3.0)(playwright-chromium@1.60.0)(postcss@8.5.23)(rolldown@1.1.5)(rollup@4.52.3)(srvx@0.12.4)(tsx@4.19.2)':
+  '@slidev/cli@52.18.0(@nuxt/kit@3.14.1592(rollup@4.52.3))(@types/markdown-it@14.1.2)(@types/node@22.15.18)(@vue/compiler-sfc@3.5.40)(cac@7.0.0)(esbuild@0.27.2)(lightningcss@1.32.0)(markdown-it-async@2.2.0)(markdown-it@14.3.0)(playwright-chromium@1.66.0)(postcss@8.5.23)(rolldown@1.1.5)(rollup@4.52.3)(srvx@0.12.4)(tsx@4.19.2)':
     dependencies:
       '@antfu/ni': 30.3.0
       '@antfu/utils': 9.3.0
@@ -5292,7 +5292,7 @@ snapshots:
       yargs: 18.0.0
       zod: 3.25.76
     optionalDependencies:
-      playwright-chromium: 1.60.0
+      playwright-chromium: 1.66.0
     transitivePeerDependencies:
       - '@cfworker/json-schema'
       - '@farmfe/core'
@@ -7950,11 +7950,11 @@ snapshots:
 
   plantuml-encoder@1.4.0: {}
 
-  playwright-chromium@1.60.0:
+  playwright-chromium@1.66.0:
     dependencies:
-      playwright-core: 1.60.0
+      playwright-core: 1.66.0
 
-  playwright-core@1.60.0: {}
+  playwright-core@1.66.0: {}
 
   points-on-curve@0.2.0: {}
 
