@@ -2,9 +2,10 @@
 
 ## Development
 
+Enter the dev environment with [devenv](https://devenv.sh/) (`direnv allow`, or `devenv shell`). This installs node, pnpm and the dependencies.
+
 To start the slide show:
 
-- `pnpm i`
 - `pnpm dev`
 - visit http://localhost:3030
 

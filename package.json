@@ -9,16 +9,14 @@
     "build:2025": "slidev build --base /2025/ --out ./dist/2025",
     "build:2024": "slidev build ./slides/2024.md --base /2024/ --out ../dist/2024",
     "build:2023": "slidev build ./slides/2023.md --base /2023/ --out ../dist/2023",
-    "dev": "slidev",
-    "export": "slidev export"
+    "dev": "slidev"
   },
   "devDependencies": {
     "@iconify-json/logos": "1.2.21",
     "@iconify-json/mdi": "1.2.3",
     "@slidev/cli": "53.2.1",
     "@slidev/theme-apple-basic": "0.25.1",
-    "playwright-chromium": "1.66.0",
     "rimraf": "6.1.5"
   },
-  "packageManager": "pnpm@10.33.4+sha512.1c67b3b359b2d408119ba1ed289f34b8fc3c6873412bec6fd264fbdc82489e510fcbecb9ce9d22dae7f3b76269d8441046014bdca53b9979cd7a561ad631b800"
+  "packageManager": "pnpm@12.9.0"
 }
