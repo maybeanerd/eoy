@@ -18,5 +18,5 @@
     "@slidev/theme-apple-basic": "0.25.1",
     "rimraf": "6.1.5"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.31.0"
 }
