@@ -38,71 +38,23 @@ End of Year presentation of my life in 2026.
 <div v-click="'1'">
 </div>
 ---
+layout: two-cols-header
+transition: slide-up
+---
+
+# 2026 in habits
+
+::left::
+
+<img :src="'/2026/images/general_1.jpg'" class="w-full h-80 object-contain" />
+
+::right::
+
+<img :src="'/2026/images/general_2.jpg'" class="w-full h-80 object-contain" />
+
+---
 transition: slide-up
 layout: statement
----
-
-# I played games
-
----
-layout: 3-images
-imageLeft: '/2025/images/games/animal_well.png'
-imageTopRight: '/2025/images/games/baldurs_gate.png'
-imageBottomRight: '/2025/images/games/ffxiv.png'
-transition: slide-up
----
-
----
-layout: intro-image-right
-image: '/2025/images/concerts/fox-stevenson.png'
-transition: slide-up
----
-
-# I also went to concerts
-
----
-layout: 3-images
-imageLeft: '/2025/images/concerts/witcher.png'
-imageTopRight: '/2025/images/concerts/top.png'
-imageBottomRight: '/2025/images/concerts/ashnikko.png'
----
-
-
----
-layout: statement
-transition: slide-up
----
-
-# And did some tech stuff
-
----
-layout: intro-image-right
-image: '/2025/images/tech/switchbrew.png'
-transition: slide-up
----
-
-# I did something
-
----
-layout: intro-image
-image: '/2025/images/nix/nixos-wallpaper.png'
-transition: slide-up
----
-
-# let's ditch Discord and move to colibri
-
----
-layout: intro-image-right
-image: '/2025/images/nix/nix.png'
-transition: slide-up
----
-
-# what is colibri even
-lets find out
-
----
-layout: statement
-transition: slide-up
 ---
 
 # I played games
@@ -166,8 +118,8 @@ transition: slide-up
 ---
 layout: 3-images
 imageLeft: '/2026/images/Games/magic_1.jpg'
-imageTopRight: '/2026/images/Games/magic_2.jpg'
-imageBottomRight: '/2026/images/Games/magic_3.jpg'
+imageTopRight: '/2026/images/Games/magic_10.png'
+imageBottomRight: '/2026/images/Games/magic_13.jpg'
 transition: slide-up
 ---
 
@@ -389,21 +341,6 @@ transition: slide-up
 ---
 
 ---
-layout: two-cols-header
-transition: slide-up
----
-
-# 2026 in habits
-
-::left::
-
-<img :src="'/2026/images/general_1.jpg'" class="w-full h-80 object-contain" />
-
-::right::
-
-<img :src="'/2026/images/general_2.jpg'" class="w-full h-80 object-contain" />
-
----
 layout: statement
 transition: slide-up
 ---
@@ -425,85 +362,6 @@ transition: slide-up
 - Client is [colibri-social/colibri.social](https://github.com/colibri-social/colibri.social), backend is [colibri-social/api](https://github.com/colibri-social/api)
 
 </v-clicks>
-
----
-layout: center
-transition: slide-up
----
-
-# The players
-
-<v-clicks>
-
-- **PDS** — Personal Data Server. Hosts accounts and repos: DID, handle, records, blobs. With spaces support it also enforces access to ATproto spaces.
-- **AppView** — Colibri's backend: XRPC API, event WebSocket, sync index and the voice SFU. Holds each Space's credentials and answers `checkAccess`.
-- **ATproto Space** — an access-controlled view across repos, identified by `at:space/{authority}/{type}/{key}`. Records stay where their author's PDS put them.
-
-</v-clicks>
-
----
-layout: center
-transition: slide-up
----
-
-# How it fits together
-
-```mermaid
-flowchart LR
-    Client["Client"]
-    PDS["Member PDS"]
-    AppView["AppView"]
-    SpacePDS["Space PDS"]
-    Store[("Local store")]
-
-    Client -- "requests via atproto-proxy" --> PDS
-    PDS -- "service auth" --> AppView
-    Client -.->|"events: WebSocket"| AppView
-    Client -.->|"voice: WebRTC"| AppView
-    SpacePDS -- "checkAccess" --> AppView
-    AppView -- "writes Space records" --> SpacePDS
-    AppView -- "pulls repos with space credential" --> PDS
-    AppView --> Store
-```
-
----
-layout: center
-transition: slide-up
----
-
-# Where does what happen?
-
-| What | Where |
-| --- | --- |
-| Messages, reactions, read state, preferences | Your repo on your PDS |
-| Channels, roles, members, moderation log | Space account's repo on the Space PDS, written by the AppView |
-| Sync, reads, notifications, events, voice | AppView |
-| Can this user read the Space? | Space PDS calls AppView `checkAccess` before issuing a space credential |
-
----
-layout: center
-transition: slide-up
----
-
-# What we self-host
-
-<v-clicks>
-
-- **We run the PDS** at `bumsco.de` on our home cluster: `ghcr.io/bluesky-social/pds:0.4.7001`
-- It hosts the **user accounts** — maybeanerd, liz, nico, crmbs, matthiasemde — and with them everyone's messages, reactions and preferences
-- It also hosts the **Space accounts themselves**: `clbr-hbb`, `clbr-bumscode`, `clbr-brozeit` — their structure repos, written by the AppView
-- **We don't self-host the API (yet)**: the AppView is `api.colibri.social` — XRPC API, events, sync index, `checkAccess` and the voice SFU
-
-</v-clicks>
-
----
-layout: center
-transition: slide-up
----
-
-# One catch
-
-The Space's PDS asks the AppView `checkAccess` before issuing a space credential, so if **api.colibri.social** is down, our Spaces are unreadable — even while our PDS is still up.
 
 ---
 layout: two-cols-header
