@@ -37,6 +37,68 @@ End of Year presentation of my life in 2026.
 </div>
 <div v-click="'1'">
 </div>
+---
+transition: slide-up
+layout: statement
+---
+
+# I played games
+
+---
+layout: 3-images
+imageLeft: '/2025/images/games/animal_well.png'
+imageTopRight: '/2025/images/games/baldurs_gate.png'
+imageBottomRight: '/2025/images/games/ffxiv.png'
+transition: slide-up
+---
+
+---
+layout: intro-image-right
+image: '/2025/images/concerts/fox-stevenson.png'
+transition: slide-up
+---
+
+# I also went to concerts
+
+---
+layout: 3-images
+imageLeft: '/2025/images/concerts/witcher.png'
+imageTopRight: '/2025/images/concerts/top.png'
+imageBottomRight: '/2025/images/concerts/ashnikko.png'
+---
+
+
+---
+layout: statement
+transition: slide-up
+---
+
+# And did some tech stuff
+
+---
+layout: intro-image-right
+image: '/2025/images/tech/switchbrew.png'
+transition: slide-up
+---
+
+# I did something
+
+---
+layout: intro-image
+image: '/2025/images/nix/nixos-wallpaper.png'
+transition: slide-up
+---
+
+# let's ditch Discord and move to colibri
+
+---
+layout: intro-image-right
+image: '/2025/images/nix/nix.png'
+transition: slide-up
+---
+
+# what is colibri even
+lets find out
 
 ---
 layout: two-cols-header
