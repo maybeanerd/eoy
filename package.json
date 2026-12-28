@@ -16,7 +16,7 @@
     "@iconify-json/mdi": "1.2.3",
     "@slidev/cli": "53.3.1",
     "@slidev/theme-apple-basic": "0.25.1",
-    "rimraf": "6.1.5"
+    "rimraf": "6.1.6"
   },
   "packageManager": "pnpm@12.31.0"
 }
