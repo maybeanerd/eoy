@@ -159,12 +159,12 @@ layout: statement
 transition: slide-up
 ---
 
-# And then I got into Zenless Zone Zero
+# And of course, Zenless Zone Zero
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/zzz_banner.png'
-imageTopRight: '/2026/images/Games/zzz_header.png'
+imageLeft: '/2026/images/Games/zzz_header.png'
+imageTopRight: '/2026/images/Games/zzz_banner.png'
 imageBottomRight: '/2026/images/Games/zzz_1.png'
 transition: slide-up
 ---
@@ -181,15 +181,7 @@ transition: slide-up
 layout: 3-images
 imageLeft: '/2026/images/Games/zzz_bricks_4.jpg'
 imageTopRight: '/2026/images/Games/zzz_cat_zone.webp'
-imageBottomRight: '/2026/images/Events/gamescom_zzz_context.png'
-transition: slide-up
----
-
----
-layout: 3-images
-imageLeft: '/2026/images/Events/gamescom_zzz_context_2.png'
-imageTopRight: '/2026/images/Events/gamescom_zzz_1.png'
-imageBottomRight: '/2026/images/Events/gamescom_zzz_3.jpg'
+imageBottomRight: 
 transition: slide-up
 ---
 
@@ -199,20 +191,13 @@ image: '/2026/images/Events/gamescom_zzz_2.jpg'
 transition: slide-up
 ---
 
-# And we ran into a shark at Gamescom
-
----
-layout: statement
-transition: slide-up
----
-
-# I also went to concerts and events
+# And we went to Gamescom
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Events/Concert_1.png'
-imageTopRight: '/2026/images/Events/Concert_2.png'
-imageBottomRight: '/2026/images/Events/Concert_3.png'
+imageLeft: '/2026/images/Events/gamescom_zzz_3.jpg'
+imageTopRight: '/2026/images/Events/gamescom_zzz_1.png'
+imageBottomRight: '/2026/images/Events/gamescom_zzz_context.png'
 transition: slide-up
 ---
 
@@ -233,6 +218,21 @@ transition: slide-up
 ---
 
 ---
+layout: statement
+transition: slide-up
+---
+
+# I also went to other events
+
+---
+layout: 3-images
+imageLeft: '/2026/images/Events/Concert_1.png'
+imageTopRight: '/2026/images/Events/Concert_2.png'
+imageBottomRight: '/2026/images/Events/Concert_3.png'
+transition: slide-up
+---
+
+---
 layout: 3-images
 imageLeft: '/2026/images/Events/hochzeit_1.jpg'
 imageTopRight: '/2026/images/Events/hochzeit_2.jpg'
@@ -245,7 +245,7 @@ layout: two-cols-header
 transition: slide-up
 ---
 
-# The wedding
+# And weddings
 
 ::left::
 
