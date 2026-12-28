@@ -47,6 +47,7 @@ layout: two-cols-header
 ::left::
 
 ## <mdi-mastodon class="text-6" /> @maybeanerd@bumscode.com
+## <mdi-at class="text-6" /> [@maybeanerd.com](https://mu.social/@maybeanerd.com)
 ## <mdi-github class="text-6" /> maybeanerd
 ## <mdi-web class="text-6" /> diluz.io/sebastian
 ## <mdi-linkedin class="text-6" /> sebastian-di-luzio
