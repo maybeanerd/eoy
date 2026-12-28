@@ -187,7 +187,7 @@ transition: slide-up
 
 ---
 layout: intro-image-right
-image: '/2026/images/Events/gamescom_zzz_2.jpg'
+image: '/2026/images/Events/gamescom_7.jpg'
 transition: slide-up
 ---
 
@@ -196,24 +196,24 @@ transition: slide-up
 ---
 layout: 3-images
 imageLeft: '/2026/images/Events/gamescom_zzz_3.jpg'
-imageTopRight: '/2026/images/Events/gamescom_zzz_1.png'
+imageTopRight: '/2026/images/Events/gamescom_zzz_2.jpg'
 imageBottomRight: '/2026/images/Events/gamescom_zzz_context.png'
 transition: slide-up
 ---
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Events/gamescom_1.jpg'
+imageLeft: '/2026/images/Events/gamescom_3.jpg'
 imageTopRight: '/2026/images/Events/gamescom_2.jpg'
-imageBottomRight: '/2026/images/Events/gamescom_3.jpg'
+imageBottomRight: '/2026/images/Events/gamescom_group_3.jpg'
 transition: slide-up
 ---
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Events/gamescom_group.jpg'
-imageTopRight: '/2026/images/Events/gamescom_group_2.jpg'
-imageBottomRight: '/2026/images/Events/gamescom_group_3.jpg'
+imageLeft: '/2026/images/Events/gamescom_6.jpg'
+imageTopRight: '/2026/images/Events/gamescom_group.jpg'
+imageBottomRight: '/2026/images/Events/gamescom_1.jpg'
 transition: slide-up
 ---
 
@@ -225,42 +225,44 @@ transition: slide-up
 # I also went to other events
 
 ---
-layout: 3-images
-imageLeft: '/2026/images/Events/Concert_1.png'
-imageTopRight: '/2026/images/Events/Concert_2.png'
-imageBottomRight: '/2026/images/Events/Concert_3.png'
+layout: intro-image-right
+image: '/2026/images/Events/Concert_1.png'
 transition: slide-up
 ---
 
+# Jungle
+
 ---
-layout: 3-images
-imageLeft: '/2026/images/Events/hochzeit_1.jpg'
-imageTopRight: '/2026/images/Events/hochzeit_2.jpg'
-imageBottomRight: '/2026/images/Events/hochzeit_3.jpg'
+layout: intro-image-right
+image: '/2026/images/Events/Concert_2.png'
 transition: slide-up
 ---
 
+# Fox Stevenson (again)
+
 ---
-layout: two-cols-header
+layout: intro-image-right
+image: '/2026/images/Events/hochzeit_3.jpg'
 transition: slide-up
 ---
 
 # And weddings
 
-::left::
 
-<img :src="'/2026/images/Events/hochzeit_4.jpg'" class="w-full h-80 object-contain" />
-
-::right::
-
-<img :src="'/2026/images/Events/hochzeit_5.jpg'" class="w-full h-80 object-contain" />
+---
+layout: 3-images
+imageLeft: '/2026/images/Events/hochzeit_4.jpg'
+imageTopRight: '/2026/images/Events/hochzeit_2.jpg'
+imageBottomRight: '/2026/images/Events/hochzeit_1.jpg'
+transition: slide-up
+---
 
 ---
 layout: two-cols-header
 transition: slide-up
 ---
 
-# A church rave
+# Kirchenrave
 
 ::left::
 
@@ -269,6 +271,7 @@ transition: slide-up
 ::right::
 
 <img :src="'/2026/images/Events/kirchenrave_2.jpg'" class="w-full h-80 object-contain" />
+
 
 ---
 layout: 3-images
