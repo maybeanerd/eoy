@@ -69,17 +69,17 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/Borderlands_3_1.png'
+imageLeft: '/2026/images/Games/Borderlands_3_3.png'
 imageTopRight: '/2026/images/Games/Borderlands_3_2.png'
-imageBottomRight: '/2026/images/Games/Borderlands_3_3.png'
+imageBottomRight: '/2026/images/Games/Borderlands_3_1.png'
 transition: slide-up
 ---
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/Satisfactory_1.png'
+imageLeft: '/2026/images/Games/Satisfactory_3.png'
 imageTopRight: '/2026/images/Games/Satisfactory_2.png'
-imageBottomRight: '/2026/images/Games/Satisfactory_3.png'
+imageBottomRight: '/2026/images/Games/Satisfactory_1.png'
 transition: slide-up
 ---
 
