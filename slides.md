@@ -184,7 +184,8 @@ image: '/2026/images/Events/gamescom_7.jpg'
 transition: slide-up
 ---
 
-# And we went to Gamescom
+# We went to Gamescom
+And cosplayed
 
 ---
 layout: 3-images
@@ -283,17 +284,17 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Tech/atproto.png'
-imageTopRight: '/2026/images/Tech/coding_1.webp'
-imageBottomRight: '/2026/images/Tech/matrix_whatsapp_bridge.png'
+imageLeft: '/2026/images/Tech/tangled_repos.png'
+imageTopRight: '/2026/images/Tech/tangled_persona.png'
+imageBottomRight: '/2026/images/Tech/tangled_knots.png'
 transition: slide-up
 ---
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Tech/tangled_1.webp'
-imageTopRight: '/2026/images/Tech/tangled_2.webp'
-imageBottomRight: '/2026/images/Tech/tangled_knots.png'
+imageLeft: '/2026/images/Tech/atproto_colibri.png'
+imageTopRight: '/2026/images/Tech/atproto.png'
+imageBottomRight: '/2026/images/Tech/coding_1.webp'
 transition: slide-up
 ---
 
@@ -316,23 +317,30 @@ transition: slide-up
 layout: 3-images
 imageLeft: '/2026/images/Wohnung/wohnung_1.jpg'
 imageTopRight: '/2026/images/Wohnung/wohnung_2.jpg'
-imageBottomRight: '/2026/images/Wohnung/wohnung_3.jpg'
-transition: slide-up
----
-
----
-layout: 3-images
-imageLeft: '/2026/images/Wohnung/wohnung_4.jpg'
-imageTopRight: '/2026/images/Wohnung/wohnung_5.jpg'
-imageBottomRight: '/2026/images/Wohnung/wohnung_6.jpg'
-transition: slide-up
----
-
----
-layout: 3-images
-imageLeft: '/2026/images/Wohnung/wohnung_7.jpg'
-imageTopRight: '/2026/images/Wohnung/wohnung_8.jpg'
 imageBottomRight: '/2026/images/Wohnung/wohnung_kauf.jpg'
+transition: slide-up
+---
+
+---
+layout: two-cols-header
+transition: slide-up
+---
+
+# Arbeitzimmer aka. Serverroom
+
+::left::
+
+<img :src="'/2026/images/Wohnung/wohnung_arbeitszimmer_before.jpg'" class="w-full h-80 object-contain" />
+
+::right::
+
+<img :src="'/2026/images/Wohnung/wohnung_arbeitszimmer_after.jpg'" class="w-full h-80 object-contain" />
+
+---
+layout: 3-images
+imageLeft: '/2026/images/Wohnung/wohnung_router_wide.jpg'
+imageTopRight: '/2026/images/Wohnung/wohnung_router_closeup.jpg'
+imageBottomRight: '/2026/images/Wohnung/wohnung_wifi_closeup.jpg'
 transition: slide-up
 ---
 
