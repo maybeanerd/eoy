@@ -155,15 +155,16 @@ transition: slide-up
 <img :src="'/2026/images/Games/oddsparks.png'" class="w-full h-80 object-contain" />
 
 ---
-layout: statement
+layout: intro-image-right
+image: '/2026/images/Games/zzz_header.png'
 transition: slide-up
 ---
 
-# And of course, Zenless Zone Zero
+# And, of course, Zenless Zone Zero
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/zzz_header.png'
+imageLeft: '/2026/images/Games/zzz_cat_zone.webp'
 imageTopRight: '/2026/images/Games/zzz_banner.png'
 imageBottomRight: '/2026/images/Games/zzz_1.png'
 transition: slide-up
@@ -340,23 +341,14 @@ layout: statement
 transition: slide-up
 ---
 
-# And then there's colibri.social
+# Rant: selfhost all the things!!!1!
 
 ---
 layout: center
 transition: slide-up
 ---
 
-# What is colibri.social?
-
-<v-clicks>
-
-- An open-source chat app built on the **AT Protocol** — Discord-like Spaces with text & voice channels, threads, roles and moderation
-- Your messages, reactions and preferences live in **your own repo** on your PDS, not in a central server's database
-- Built on **ATproto Spaces**: access-controlled groups of records that stay in their authors' repos
-- Client is [colibri-social/colibri.social](https://github.com/colibri-social/colibri.social), backend is [colibri-social/api](https://github.com/colibri-social/api)
-
-</v-clicks>
+tbd
 
 ---
 layout: two-cols-header
