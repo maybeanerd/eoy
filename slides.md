@@ -85,9 +85,9 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/arc_raiders_1.png'
-imageTopRight: '/2026/images/Games/arc_raiders_2.png'
-imageBottomRight: '/2026/images/Games/arc_raiders_3.png'
+imageLeft: '/2026/images/Games/arc_raiders_5.png'
+imageTopRight: '/2026/images/Games/arc_raiders_3.png'
+imageBottomRight: '/2026/images/Games/arc_raiders_4.png'
 transition: slide-up
 ---
 
@@ -101,16 +101,16 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/games_zelda_1.jpg'
-imageTopRight: '/2026/images/Games/games_zelda_2.jpg'
-imageBottomRight: '/2026/images/Games/games_zelda_3.jpg'
+imageLeft: '/2026/images/Games/games_zelda_3.jpg'
+imageTopRight: '/2026/images/Games/games_zelda_1.jpg'
+imageBottomRight: '/2026/images/Games/games_zelda_2.jpg'
 transition: slide-up
 ---
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/ghost_of_tsushima_1.png'
-imageTopRight: '/2026/images/Games/ghost_of_tsushima_2.png'
+imageLeft: '/2026/images/Games/ghost_of_tsushima_4.png'
+imageTopRight: '/2026/images/Games/ghost_of_tsushima_1.png'
 imageBottomRight: '/2026/images/Games/ghost_of_tsushima_3.png'
 transition: slide-up
 ---
@@ -125,7 +125,7 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/mixtape_1.png'
+imageLeft: '/2026/images/Games/mixtape_4.png'
 imageTopRight: '/2026/images/Games/mixtape_2.png'
 imageBottomRight: '/2026/images/Games/mixtape_3.png'
 transition: slide-up
@@ -144,7 +144,7 @@ layout: two-cols-header
 transition: slide-up
 ---
 
-# And a few smaller games
+# Also couple coop
 
 ::left::
 
@@ -172,16 +172,8 @@ transition: slide-up
 ---
 layout: 3-images
 imageLeft: '/2026/images/Games/zzz_bricks_1.jpg'
-imageTopRight: '/2026/images/Games/zzz_bricks_2.jpg'
+imageTopRight: '/2026/images/Games/zzz_bricks_4.jpg'
 imageBottomRight: '/2026/images/Games/zzz_bricks_3.jpg'
-transition: slide-up
----
-
----
-layout: 3-images
-imageLeft: '/2026/images/Games/zzz_bricks_4.jpg'
-imageTopRight: '/2026/images/Games/zzz_cat_zone.webp'
-imageBottomRight: 
 transition: slide-up
 ---
 
@@ -197,7 +189,7 @@ transition: slide-up
 layout: 3-images
 imageLeft: '/2026/images/Events/gamescom_zzz_3.jpg'
 imageTopRight: '/2026/images/Events/gamescom_zzz_2.jpg'
-imageBottomRight: '/2026/images/Events/gamescom_zzz_context.png'
+imageBottomRight: '/2026/images/Events/zzz_stage.jpg'
 transition: slide-up
 ---
 
