@@ -175,7 +175,7 @@ layout: 3-images
 imageLeft: '/2026/images/Games/zzz_bricks_1.jpg'
 imageTopRight: '/2026/images/Games/zzz_bricks_2.jpg'
 imageBottomRight: '/2026/images/Games/zzz_bricks_3.jpg'
-transition: slide-up
+transition: slide-left
 ---
 
 ---
@@ -208,7 +208,7 @@ layout: 3-images
 imageLeft: '/2026/images/Events/gamescom_4.jpg'
 imageTopRight: '/2026/images/Events/gamescom_group.jpg'
 imageBottomRight: '/2026/images/Events/gamescom_5.jpg'
-transition: slide-up
+transition: slide-left
 ---
 
 ---
@@ -287,7 +287,7 @@ layout: 3-images
 imageLeft: '/2026/images/Events/we_are_developers_1.jpg'
 imageTopRight: '/2026/images/Events/we_are_developers_2.jpg'
 imageBottomRight: '/2026/images/Events/we_are_developers_3.jpg'
-transition: slide-up
+transition: slide-left
 ---
 
 ---
@@ -323,10 +323,18 @@ transition: slide-up
 
 ---
 layout: 3-images
+imageLeft: '/2026/images/Tech/matrix_signal.png'
+imageTopRight: '/2026/images/Tech/matrix_bridges.png'
+imageBottomRight: '/2026/images/Tech/grafana_wide.png'
+transition: slide-up
+---
+
+---
+layout: 3-images
 imageLeft: '/2026/images/Tech/crowdsec_1.png'
 imageTopRight: '/2026/images/Tech/crowdsec_2.png'
 imageBottomRight: '/2026/images/Tech/crowdsec_3.png'
-transition: slide-up
+transition: slide-left
 ---
 
 ---
@@ -364,7 +372,7 @@ layout: 3-images
 imageLeft: '/2026/images/Wohnung/wohnung_router_wide.jpg'
 imageTopRight: '/2026/images/Wohnung/wohnung_router_closeup.jpg'
 imageBottomRight: '/2026/images/Wohnung/wohnung_wifi_closeup.jpg'
-transition: slide-up
+transition: slide-left
 ---
 
 ---
@@ -374,14 +382,6 @@ transition: slide-up
 
 # Rant: 
 # selfhost all the things!!!1!
-
----
-layout: 3-images
-imageLeft: '/2026/images/Tech/matrix_signal.png'
-imageTopRight: '/2026/images/Tech/matrix_bridges.png'
-imageBottomRight: '/2026/images/Tech/grafana_wide.png'
-transition: slide-up
----
 
 
 ---
