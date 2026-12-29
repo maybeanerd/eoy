@@ -69,25 +69,25 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/Borderlands_3_3.png'
+imageLeft: '/2026/images/Games/Borderlands_3_1.png'
 imageTopRight: '/2026/images/Games/Borderlands_3_2.png'
-imageBottomRight: '/2026/images/Games/Borderlands_3_1.png'
+imageBottomRight: '/2026/images/Games/Borderlands_3_3.png'
 transition: slide-up
 ---
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/Satisfactory_3.png'
+imageLeft: '/2026/images/Games/Satisfactory_1.png'
 imageTopRight: '/2026/images/Games/Satisfactory_2.png'
-imageBottomRight: '/2026/images/Games/Satisfactory_1.png'
+imageBottomRight: '/2026/images/Games/Satisfactory_3.png'
 transition: slide-up
 ---
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/arc_raiders_5.png'
-imageTopRight: '/2026/images/Games/arc_raiders_3.png'
-imageBottomRight: '/2026/images/Games/arc_raiders_4.png'
+imageLeft: '/2026/images/Games/arc_raiders_1.png'
+imageTopRight: '/2026/images/Games/arc_raiders_2.png'
+imageBottomRight: '/2026/images/Games/arc_raiders_3.png'
 transition: slide-up
 ---
 
@@ -101,16 +101,16 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/games_zelda_3.jpg'
-imageTopRight: '/2026/images/Games/games_zelda_1.jpg'
-imageBottomRight: '/2026/images/Games/games_zelda_2.jpg'
+imageLeft: '/2026/images/Games/games_zelda_1.jpg'
+imageTopRight: '/2026/images/Games/games_zelda_2.jpg'
+imageBottomRight: '/2026/images/Games/games_zelda_3.jpg'
 transition: slide-up
 ---
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/ghost_of_tsushima_4.png'
-imageTopRight: '/2026/images/Games/ghost_of_tsushima_1.png'
+imageLeft: '/2026/images/Games/ghost_of_tsushima_1.png'
+imageTopRight: '/2026/images/Games/ghost_of_tsushima_2.png'
 imageBottomRight: '/2026/images/Games/ghost_of_tsushima_3.png'
 transition: slide-up
 ---
@@ -125,7 +125,7 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Games/mixtape_4.png'
+imageLeft: '/2026/images/Games/mixtape_1.png'
 imageTopRight: '/2026/images/Games/mixtape_2.png'
 imageBottomRight: '/2026/images/Games/mixtape_3.png'
 transition: slide-up
@@ -173,14 +173,14 @@ transition: slide-up
 ---
 layout: 3-images
 imageLeft: '/2026/images/Games/zzz_bricks_1.jpg'
-imageTopRight: '/2026/images/Games/zzz_bricks_4.jpg'
+imageTopRight: '/2026/images/Games/zzz_bricks_2.jpg'
 imageBottomRight: '/2026/images/Games/zzz_bricks_3.jpg'
 transition: slide-up
 ---
 
 ---
 layout: intro-image-right
-image: '/2026/images/Events/gamescom_7.jpg'
+image: '/2026/images/Events/gamescom_1.jpg'
 transition: slide-up
 ---
 
@@ -189,7 +189,7 @@ And cosplayed
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Events/gamescom_zzz_3.jpg'
+imageLeft: '/2026/images/Events/gamescom_zzz_1.jpg'
 imageTopRight: '/2026/images/Events/gamescom_zzz_2.jpg'
 imageBottomRight: '/2026/images/Events/zzz_stage.jpg'
 transition: slide-up
@@ -197,17 +197,17 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Events/gamescom_3.jpg'
-imageTopRight: '/2026/images/Events/gamescom_2.jpg'
+imageLeft: '/2026/images/Events/gamescom_2.jpg'
+imageTopRight: '/2026/images/Events/gamescom_3.jpg'
 imageBottomRight: '/2026/images/Events/gamescom_group_3.jpg'
 transition: slide-up
 ---
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Events/gamescom_6.jpg'
+imageLeft: '/2026/images/Events/gamescom_4.jpg'
 imageTopRight: '/2026/images/Events/gamescom_group.jpg'
-imageBottomRight: '/2026/images/Events/gamescom_1.jpg'
+imageBottomRight: '/2026/images/Events/gamescom_5.jpg'
 transition: slide-up
 ---
 
@@ -236,7 +236,7 @@ transition: slide-up
 
 ---
 layout: intro-image-right
-image: '/2026/images/Events/hochzeit_3.jpg'
+image: '/2026/images/Events/hochzeit_1.jpg'
 transition: slide-up
 ---
 
@@ -245,9 +245,9 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Events/hochzeit_4.jpg'
-imageTopRight: '/2026/images/Events/hochzeit_2.jpg'
-imageBottomRight: '/2026/images/Events/hochzeit_1.jpg'
+imageLeft: '/2026/images/Events/hochzeit_2.jpg'
+imageTopRight: '/2026/images/Events/hochzeit_3.jpg'
+imageBottomRight: '/2026/images/Events/hochzeit_4.jpg'
 transition: slide-up
 ---
 
