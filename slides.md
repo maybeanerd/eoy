@@ -315,7 +315,7 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Tech/ha_1.png'
+imageLeft: '/2026/images/Tech/ha_1.webp'
 imageTopRight: '/2026/images/Tech/ha_2.png'
 imageBottomRight: '/2026/images/Tech/ha_3.png'
 transition: slide-up
