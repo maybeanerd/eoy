@@ -42,7 +42,7 @@ layout: two-cols-header
 transition: slide-up
 ---
 
-# 2026 in habits
+# Habitses
 
 ::left::
 
@@ -250,6 +250,21 @@ imageTopRight: '/2026/images/Events/hochzeit_2.jpg'
 imageBottomRight: '/2026/images/Events/hochzeit_1.jpg'
 transition: slide-up
 ---
+
+---
+layout: two-cols-header
+transition: slide-up
+---
+
+# A knightly night
+
+::left::
+
+<img :src="'/2026/images/Events/kiska_party_2.jpg'" class="w-full h-80 object-contain" />
+
+::right::
+
+<img :src="'/2026/images/Events/kiska_party_3.jpg'" class="w-full h-80 object-contain" />
 
 ---
 layout: two-cols-header
