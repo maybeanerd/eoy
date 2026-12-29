@@ -13,4 +13,6 @@ Edit the [slides.md](./slides.md) to see the changes.
 
 Older presentations are moved to their own md file and built in sub paths for archival deployments.
 
+To losslessly optimize images in `public/` (PNG and JPEG), run `optimize-images` inside the dev environment and commit the result.
+
 Learn more about Slidev on [documentations](https://sli.dev/).
