@@ -309,7 +309,7 @@ transition: slide-up
 layout: 3-images
 imageLeft: '/2026/images/Tech/abs-to-bookhive.png'
 imageTopRight: '/2026/images/Tech/atproto.png'
-imageBottomRight: '/2026/images/Tech/atproto_colibri.png'
+imageBottomRight: '/2026/images/Tech/bookhive.png'
 transition: slide-up
 ---
 
@@ -376,11 +376,29 @@ transition: slide-up
 # selfhost all the things!!!1!
 
 ---
-layout: center
+layout: 3-images
+imageLeft: '/2026/images/Tech/matrix_signal.png'
+imageTopRight: '/2026/images/Tech/matrix_bridges.png'
+imageBottomRight: '/2026/images/Tech/grafana_wide.png'
 transition: slide-up
 ---
 
-tbd
+
+---
+layout: statement
+transition: slide-up
+---
+
+# Create an atproto Account
+# And move to our Colibri Space!
+
+---
+layout: 3-images
+imageLeft: '/2026/images/Tech/colibri_space.png'
+imageTopRight: '/2026/images/Tech/colibri_profile.png'
+imageBottomRight: '/2026/images/Tech/colibri_emoji.png'
+transition: slide-up
+---
 
 ---
 layout: two-cols-header
