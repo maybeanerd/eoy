@@ -322,6 +322,14 @@ transition: slide-up
 ---
 
 ---
+layout: 3-images
+imageLeft: '/2026/images/Tech/crowdsec_1.png'
+imageTopRight: '/2026/images/Tech/crowdsec_2.png'
+imageBottomRight: '/2026/images/Tech/crowdsec_3.png'
+transition: slide-up
+---
+
+---
 layout: statement
 transition: slide-up
 ---
