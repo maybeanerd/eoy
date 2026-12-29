@@ -307,9 +307,9 @@ transition: slide-up
 
 ---
 layout: 3-images
-imageLeft: '/2026/images/Tech/atproto_colibri.png'
+imageLeft: '/2026/images/Tech/abs-to-bookhive.png'
 imageTopRight: '/2026/images/Tech/atproto.png'
-imageBottomRight: '/2026/images/Tech/coding_1.webp'
+imageBottomRight: '/2026/images/Tech/atproto_colibri.png'
 transition: slide-up
 ---
 
