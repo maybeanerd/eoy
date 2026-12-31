@@ -357,7 +357,7 @@ layout: two-cols-header
 transition: slide-up
 ---
 
-# Arbeitzimmer aka. Serverroom
+# Arbeitszimmer aka. Serverroom
 
 ::left::
 
@@ -366,14 +366,6 @@ transition: slide-up
 ::right::
 
 <img :src="'/2026/images/Wohnung/wohnung_arbeitszimmer_after.jpg'" class="w-full h-80 object-contain" />
-
----
-layout: 3-images
-imageLeft: '/2026/images/Wohnung/wohnung_router_wide.jpg'
-imageTopRight: '/2026/images/Wohnung/wohnung_router_closeup.jpg'
-imageBottomRight: '/2026/images/Wohnung/wohnung_wifi_closeup.jpg'
-transition: slide-left
----
 
 ---
 layout: statement
