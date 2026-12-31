@@ -256,7 +256,7 @@ layout: two-cols-header
 transition: slide-up
 ---
 
-# A knightly night
+# A fancy birthday
 
 ::left::
 
